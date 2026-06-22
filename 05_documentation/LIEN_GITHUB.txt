@@ -1,0 +1,27 @@
+DEPOT GITHUB DU PROJET
+========================
+
+Lien du depot : [A COMPLETER - creer un repo GitHub et coller le lien ici]
+
+Exemple de format attendu :
+https://github.com/votre-username/air-quality-anomaly-detection
+
+-------------------------------------------------------------
+Comment creer le depot rapidement :
+-------------------------------------------------------------
+
+1. Va sur https://github.com/new
+2. Nom du repo : air-quality-anomaly-detection
+3. Description : Detection d'anomalies de pollution de l'air par LSTM Autoencoder (PFE)
+4. Public
+5. Cree le repo (sans README, on en a deja un)
+
+6. Dans le terminal, depuis le dossier du projet :
+   git init
+   git add .
+   git commit -m "Initial commit - PFE Air Quality Anomaly Detection"
+   git branch -M main
+   git remote add origin https://github.com/VOTRE-USERNAME/air-quality-anomaly-detection.git
+   git push -u origin main
+
+7. Copie le lien final ici dans ce fichier.
